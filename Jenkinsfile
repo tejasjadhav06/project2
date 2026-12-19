@@ -28,7 +28,7 @@ pipeline{
         }
         stage("Update Deployment Image"){
             steps{
-                sh "kubectl set image deployment httpd project2=tejas0227/project2:${BUILD_NUMBER}"
+                sh "kubectl set image deployment proj2 httpd=tejas0227/project2:${BUILD_NUMBER}"
             }
         }
     }
